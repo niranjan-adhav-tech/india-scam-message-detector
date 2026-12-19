@@ -1,0 +1,4 @@
+build/
+preds/
+__pycache__/
+*.safetensors
